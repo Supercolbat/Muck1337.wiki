@@ -34,10 +34,10 @@ Teleports you to a specified player.
 
 > Issue: untested
 
-### `/allchests <username>`
+### `/openchests <username>`
 Opens every chest and grants you the powerup.
 
-> Issue: doesn't pick up the powerup
+> Issue: doesn't pick up the powerups
 
 
 # Non-functioning chat commands
