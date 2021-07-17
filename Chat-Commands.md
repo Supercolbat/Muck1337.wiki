@@ -34,7 +34,7 @@ Teleports you to a specified player.
 
 > Issue: untested
 
-### `/openchests <username>`
+### `/openchests`
 Opens every chest and grants you the powerup.
 
 > Issue: doesn't pick up the powerups
