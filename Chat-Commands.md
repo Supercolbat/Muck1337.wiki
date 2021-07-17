@@ -8,7 +8,7 @@ Spawns an item into your inventory or drops it onto the floor if your inventory 
 ### `/powerup <powerup name> <amount>`
 Grants you the specified amount of the powerup listed.
 
-### `/leaveisland`
+### `/sail`
 Ignores the boat completion percentage and begins the boat sail event.
 
 ### `/hell`
@@ -18,32 +18,43 @@ Ignores the boat completion percentage and begins the boat sail event.
 
 > Note: much funnier when you are playing with unsuspecting players and you have godmode
 
+### `/killmobs`
+Kills every mob in the map.
+
+
 # Semi-Functioning chat commands
 ### `/pickup`
 
 Picks up all items that are able to be picked up.
 
-> Issue: only picks up items that spawn at the beginning of the game and not later items.
+> Issue: doesn't pick up dropped items that you walk on to pick up
 
-### `/clip [on/off]`
-When set off, your player is allowed to move through any obstacles.
+### `/tp <username>`
+Teleports you to a specified player.
 
-> Issue: you cannot fly in this mode... yet! This means that you will just fall through the floor.
+> Issue: untested
 
-### `/tp`
-Teleports you to a player.
+### `/allchests <username>`
+Opens every chest and grants you the powerup.
 
-> Issue: Only teleports to the first `OnlinePlayer` found meaning you have can only teleport to one player and only that one player.
+> Issue: doesn't pick up the powerup
+
 
 # Non-functioning chat commands
-### `/nick`
-Sets your nickname
+### `/itemuser <username> <item> (amount)`
+Spawns item at a user's location
 
-> Issue: Doesn't set your nickname
+> Issue: Doesn't spawn item at a user's location
+
+### `/powerupuser <username> <item> (amount)`
+Spawns powerup at a user's location
+
+> Issue: Doesn't spawn powerup at a user's location
+
 
 # Testing commands
 ### `/id`
-Gives you the item ID of the item you are holding.
+Returns the ID of the item you are holding.
 
 > Minor issue: Does not check when the item you are holding is null.
 
