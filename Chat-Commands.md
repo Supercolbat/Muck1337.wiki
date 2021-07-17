@@ -2,7 +2,7 @@
 ### `/dupe`
 Dupes all the items in your inventory (including armor) and drops them on the floor.
 
-### `/item <item name>`
+### `/item <item name> <amount>`
 Spawns an item into your inventory or drops it onto the floor if your inventory is full.
 
 ### `/powerup <powerup name> <amount>`
