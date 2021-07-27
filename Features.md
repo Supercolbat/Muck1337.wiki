@@ -4,7 +4,7 @@
 * ### [Chat commands](./Chat-Commands)
 * ### Noclip flight (keybind: F)
 * ### Godmode (currently not toggleable)
-* ### One shot everything (minus Dragon and players)
+* ### ~~One shot everything (minus Dragon and players)~~
 * ### Dupe items by middle clicking while holding item in inventory
 * ### Infinite jumps
 * ### No hunger or stamina drain
