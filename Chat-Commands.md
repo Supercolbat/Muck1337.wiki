@@ -30,7 +30,7 @@ Kills every mob in the map.
 
 Picks up every item or powerup in the map. If none are chosen, it will default to pickup up everything.
 
-> Issue: Everything picks up regardless of what you choose.
+> Issue: Items pick up even when you choose powerups. Not the other way around.
 > Issue 2: The powerups stack in a pillar (from below the ground to above you) when the command is ran instead of all of them getting picked up by you.
 
 ### `/chests`
