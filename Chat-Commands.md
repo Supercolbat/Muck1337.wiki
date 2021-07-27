@@ -1,14 +1,17 @@
 # Functioning chat commands
-### `/dupe`
-Dupes all the items in your inventory (including armor) and drops them on the floor.
+### `/tp <username>`
+Teleports you to a specified player. Non-case sensitive.
 
-### `/item <item name> <amount>`
+### `/item <item name> <amount>` (alias: `/i`)
 Spawns an item into your inventory or drops it onto the floor if your inventory is full.
 
-### `/powerup <powerup name> <amount>`
+### `/powerup <powerup name> <amount>` (alias: `/pow`)
 Grants you the specified amount of the powerup listed.
 
-### `/sail`
+### `/dupe` (alias: `/d`)
+Dupes all the items in your inventory (including armor) and drops them on the floor.
+
+### `/sail` (alias: `/sl`)
 Ignores the boat completion percentage and begins the boat sail event.
 
 ### `/hell`
@@ -16,41 +19,24 @@ Ignores the boat completion percentage and begins the boat sail event.
 
 **HELL HAS BEEN UNLEASHED.**
 
-> Note: much funnier when you are playing with unsuspecting players and you have godmode
+> Note: much funnier when you are playing with unsuspecting players and you have invincibility
 
-### `/killmobs`
+### `/killmobs` (alias: `/mobs`)
 Kills every mob in the map.
 
 
 # Semi-Functioning chat commands
-### `/pickup`
+### `/pickup ([items, powerups])` (alias: `/pick`)
 
-Picks up all items that are able to be picked up.
+Picks up every item or powerup in the map. If none are chosen, it will default to pickup up everything.
 
-> Issue: doesn't pick up dropped items that you walk on to pick up
+> Issue: Everything picks up regardless of what you choose.
+> Issue 2: The powerups stack in a pillar (from below the ground to above you) when the command is ran instead of all of them getting picked up by you.
 
-### `/tp <username>`
-Teleports you to a specified player.
+### `/chests`
+Opens every loot chest within the player's vicinity.
 
-> Issue: untested
-
-### `/openchests`
-Opens every chest and grants you the powerup.
-
-> Issue: doesn't pick up the powerups
-
-
-# Non-functioning chat commands
-### `/itemuser <username> <item> (amount)`
-Spawns item at a user's location
-
-> Issue: Doesn't spawn item at a user's location
-
-### `/powerupuser <username> <item> (amount)`
-Spawns powerup at a user's location
-
-> Issue: Doesn't spawn powerup at a user's location
-
+> Issue: As stated, only the chests around the player open (however the range is large). I assume that some of the chests don't open because they aren't loaded.
 
 # Testing commands
 ### `/id`
